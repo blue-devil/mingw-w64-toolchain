@@ -6,7 +6,7 @@
 _pkgname=xz
 
 pkgname=mingw-w64-xz
-pkgver=5.8.3
+pkgver=5.8.5
 pkgrel=1
 pkgdesc="Library and command line tools for XZ and LZMA compressed files (mingw-w64)"
 arch=('any')
@@ -17,7 +17,7 @@ makedepends=('mingw-w64-configure')
 options=('!strip' 'staticlibs' '!buildflags')
 validpgpkeys=('3690C240CE51B4670D30AD1C38EE757D69184620') # Lasse Collin <lasse.collin@tukaani.org>
 source=("https://github.com/tukaani-project/xz/releases/download/v${pkgver}/xz-${pkgver}.tar.xz"{,.sig})
-sha256sums=('fff1ffcf2b0da84d308a14de513a1aa23d4e9aa3464d17e64b9714bfdd0bbfb6'
+sha256sums=('753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2'
             'SKIP')
 
 # Windows targets to build. aarch64-w64-mingw32 is experimental (see README.EN.md).
